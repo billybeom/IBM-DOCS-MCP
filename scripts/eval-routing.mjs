@@ -7,6 +7,7 @@
  *
  *   node scripts/eval-routing.mjs                 # 캐시된 라벨셋으로 평가
  *   node scripts/eval-routing.mjs --rebuild       # 라벨셋 재생성 후 평가
+ *   node scripts/eval-routing.mjs --add-labels a,b # 지정한 제품의 라벨만 만들어 기존 라벨셋에 병합 후 평가
  *   node scripts/eval-routing.mjs --per-product 8 # 제품당 라벨 수 (기본 6)
  *
  * 라벨은 각 제품 TOC 의 실제 문서 제목에서 뽑는다. 검색 결과에서 뽑으면
@@ -89,9 +90,9 @@ function tocLeaves(items, out = []) {
 const GENERIC =
   /^(overview|introduction|getting started|welcome|release notes|what's new|whats new|troubleshooting|faq|glossary|prerequisites|installing|configuring|administering|security|reference|planning|upgrading|known issues|limitations|notices|about|home|index|tutorials?)\b/i;
 
-async function buildLabels() {
+async function buildLabels(ids = IDS) {
   const labeled = [];
-  for (const id of IDS) {
+  for (const id of ids) {
     const p = PRODUCTS[id];
     const all = [];
     for (const c of p.components) {
@@ -117,8 +118,17 @@ async function buildLabels() {
     console.error(`  ${id.padEnd(10)} TOC leaf ${String(all.length).padStart(5)}  후보 ${String(cand.length).padStart(5)}  선택 ${picked.length}`);
     for (const d of picked) labeled.push({ product: id, query: d.title.trim(), href: d.href });
   }
-  writeFileSync(LABELS, JSON.stringify(labeled, null, 2));
-  return labeled;
+  if (ids === IDS) {
+    writeFileSync(LABELS, JSON.stringify(labeled, null, 2));
+    return labeled;
+  }
+  // 일부 제품만 만든 경우: 같은 제품의 기존 라벨은 교체하고 나머지는 그대로 둔다.
+  const kept = existsSync(LABELS)
+    ? JSON.parse(readFileSync(LABELS, "utf8")).filter((l) => !ids.includes(l.product))
+    : [];
+  const merged = [...kept, ...labeled];
+  writeFileSync(LABELS, JSON.stringify(merged, null, 2));
+  return merged;
 }
 
 // ---------------------------------------------------------------- 채점
@@ -145,10 +155,20 @@ function productOrder(hits) {
 
 // ---------------------------------------------------------------- 실행
 
+const addIdx = argv.indexOf("--add-labels");
+const addIds = addIdx >= 0 ? (argv[addIdx + 1] ?? "").split(",").map((s) => s.trim()).filter(Boolean) : [];
+const badIds = addIds.filter((id) => !PRODUCTS[id]);
+if (badIds.length || (addIdx >= 0 && addIds.length === 0)) {
+  console.error(`--add-labels: 알 수 없는 제품 id: ${badIds.join(", ") || "(없음)"}`);
+  process.exit(2);
+}
+
 const labels =
   flag("--rebuild") || !existsSync(LABELS)
     ? (console.error("라벨셋 생성 중..."), await buildLabels())
-    : JSON.parse(readFileSync(LABELS, "utf8"));
+    : addIds.length
+      ? (console.error(`라벨 추가 생성 중: ${addIds.join(", ")}`), await buildLabels(addIds))
+      : JSON.parse(readFileSync(LABELS, "utf8"));
 
 console.error(`\n라벨 ${labels.length}개 / 제품 ${IDS.length}종 / shortlist ${SHORTLIST}\n평가 중...\n`);
 
@@ -192,6 +212,13 @@ const results = await pool(labels, 4, async (lab) => {
 });
 
 const ok = results.filter((r) => r && !r.error);
+const failedRuns = results.filter((r) => r?.error);
+if (failedRuns.length) {
+  const kinds = {};
+  for (const r of failedRuns) kinds[r.error] = (kinds[r.error] ?? 0) + 1;
+  console.error(`\n! 평가 실패 ${failedRuns.length}/${results.length}건 (집계에서 제외됨)`);
+  for (const [k, v] of Object.entries(kinds)) console.error(`  ${v}x ${k}`);
+}
 const pct = (n) => ((n / ok.length) * 100).toFixed(1).padStart(5) + "%";
 const count = (f) => ok.filter(f).length;
 

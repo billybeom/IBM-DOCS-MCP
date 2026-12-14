@@ -478,5 +478,510 @@
     "product": "wmbroker",
     "query": "Using Event Filters",
     "href": "SSHB271_12.1.0/broker_java_api_client_prog_gd/to-filtering.html"
+  },
+  {
+    "product": "sterlingagenthub",
+    "query": "Networking and security model",
+    "href": "SSATLV_1.0.0/c_ocp_networking_security.html"
+  },
+  {
+    "product": "sterlingagenthub",
+    "query": "Network policies",
+    "href": "SSATLV_1.0.0/r_network_policies.html"
+  },
+  {
+    "product": "sterlingagenthub",
+    "query": "Setup guidelines",
+    "href": "SSATLV_1.0.0/r_setup_guidelines.html"
+  },
+  {
+    "product": "sterlingagenthub",
+    "query": "Step 1: Prepare the installer environment",
+    "href": "SSATLV_1.0.0/t_ocp_prepare_installer_environment.html"
+  },
+  {
+    "product": "sterlingagenthub",
+    "query": "Step 3: Install and configure Service Mesh",
+    "href": "SSATLV_1.0.0/t_ocp_service_mesh_setup.html"
+  },
+  {
+    "product": "sterlingagenthub",
+    "query": "Step 5: Obtain the container images",
+    "href": "SSATLV_1.0.0/t_ocp_obtain_images.html"
+  },
+  {
+    "product": "sterlingb2bsaas",
+    "query": "Complex flows",
+    "href": "SSRJDU/business_transaction_intelligence/QA/bti_qa_complex_flow.html"
+  },
+  {
+    "product": "sterlingb2bsaas",
+    "query": "Custom business views",
+    "href": "SSRJDU/business_transaction_intelligence/QA/bti_qa_custom_biz_views.html"
+  },
+  {
+    "product": "sterlingb2bsaas",
+    "query": "Exporting code lists in bulk",
+    "href": "SSRJDU/confighub/Watson_Assistant/t-export-code-list-bulk.html"
+  },
+  {
+    "product": "sterlingb2bsaas",
+    "query": "Creating PGP keys within trading partner business aliases",
+    "href": "SSRJDU/confighub/Watson_Assistant/t_associating_pgp_key_trad_partner.html"
+  },
+  {
+    "product": "sterlingb2bsaas",
+    "query": "Compliance comparison",
+    "href": "SSRJDU/einvoicing/SCN_eINV_Comparison_Matrix.html"
+  },
+  {
+    "product": "sterlingb2bsaas",
+    "query": "Ship milestone - EDIFACT",
+    "href": "SSRJDU/business_transaction_intelligence/QA/bti_qa_ship_edifact.html"
+  },
+  {
+    "product": "sterlingb2bsuite",
+    "query": "IBM Sterling B2B Integration Suite V2.1.1 documentation",
+    "href": "SSSWIA_2.1.1/b2b_gateways_kc_welcome.html"
+  },
+  {
+    "product": "sterlingb2bi",
+    "query": "What's deprecated in 6.2.2.0",
+    "href": "SS3JSW_6.2.2/whatsnew/whats_new/integrator/whats_deprecated_6220.html"
+  },
+  {
+    "product": "sterlingb2bi",
+    "query": "Property files updates",
+    "href": "SS3JSW_6.2.2/installing/installing/filegateway/SFGUpdatePropFiles.html"
+  },
+  {
+    "product": "sterlingb2bi",
+    "query": "Import Converted zSeries Data",
+    "href": "SS3JSW_6.2.2/administering/administering/integrator/SI_Import_TP_Zsers.html"
+  },
+  {
+    "product": "sterlingb2bi",
+    "query": "Modifying environment settings for REST services",
+    "href": "SS3JSW_6.2.2/administering/administering/globalmailbox/gdha_change_settings_rest_services.html"
+  },
+  {
+    "product": "sterlingb2bi",
+    "query": "if...then...else",
+    "href": "SS3JSW_6.2.2/managing/managing/standards/c_STDS_ME_ifthenelse.html"
+  },
+  {
+    "product": "sterlingb2bi",
+    "query": "Monitoring with the AWR Report",
+    "href": "SS3JSW_6.2.2/performance/performance/integrator/SIPM_DB_Orcl_MntrAWR.html"
+  },
+  {
+    "product": "sterlingb2biagents",
+    "query": "Product overview",
+    "href": "SSLINU/overview/product-overview.html"
+  },
+  {
+    "product": "sterlingb2biagents",
+    "query": "Uninstalling the agents",
+    "href": "SSLINU/getting-started/uninstall-agents.html"
+  },
+  {
+    "product": "sterlingb2biagents",
+    "query": "Adapter and service diagnostics",
+    "href": "SSLINU/resolve-issues/diagnose-adapters-services.html"
+  },
+  {
+    "product": "sterlingb2biagents",
+    "query": "Configure security and access",
+    "href": "SSLINU/manage-secure/security-access.html"
+  },
+  {
+    "product": "sterlingb2biagents",
+    "query": "Product connection fails",
+    "href": "SSLINU/troubleshooting/product-connection-fails.html"
+  },
+  {
+    "product": "sterlingb2biagents",
+    "query": "Telemetry data is missing or incomplete",
+    "href": "SSLINU/troubleshooting/telemetry-not-available.html"
+  },
+  {
+    "product": "sterlingcallcenter",
+    "query": "... in previous years",
+    "href": "SSYLSL_10.0.0/cc_nextgen/overview/cc_ng_archives_whatsnew_previous_years.html"
+  },
+  {
+    "product": "sterlingcallcenter",
+    "query": "2 May 2025 (25.1.3.2-10.0.2503.2 (SaaS))",
+    "href": "SSYLSL_10.0.0/installation/CCC_FP/c_DefectsAddressedInThisFixPack.html#reference_25132"
+  },
+  {
+    "product": "sterlingcallcenter",
+    "query": "Defining a process type's primary information",
+    "href": "SSYLSL_10.0.0/configuration/t_DefiningAProcessTypesPrimaryInformation.html"
+  },
+  {
+    "product": "sterlingcallcenter",
+    "query": "Add an asset to an item",
+    "href": "SSYLSL_10.0.0/administering/t_BC_AddAnAssetToAnItem.html"
+  },
+  {
+    "product": "sterlingcallcenter",
+    "query": "Adding line relationship types",
+    "href": "SSYLSL_10.0.0/configuration/t_add_line_relationship_types.html"
+  },
+  {
+    "product": "sterlingcallcenter",
+    "query": "Files required to create an identifier screen",
+    "href": "SSYLSL_10.0.0/customization/c_ws_filesinanidentifierscreen.html"
+  },
+  {
+    "product": "sterlingcpq",
+    "query": "... in the platform",
+    "href": "SS4QMC_10.0.0/newfeatures/cpq_main_whatsnew.html"
+  },
+  {
+    "product": "sterlingcpq",
+    "query": "Specifying a transaction as externally-triggered",
+    "href": "SS4QMC_10.0.0/configuration/t_SpecifyingATransactionAsExternally-Triggered.html"
+  },
+  {
+    "product": "sterlingcpq",
+    "query": "Managing master data upload",
+    "href": "SS4QMC_10.0.0/configuration/r_BC_ManageMasterDataUpload.html"
+  },
+  {
+    "product": "sterlingcpq",
+    "query": "Reset the quotes dashboard",
+    "href": "SS4QMC_10.0.0/user/t_SFORCE_ResetTheQuotesDashboard.html"
+  },
+  {
+    "product": "sterlingcpq",
+    "query": "Buyer, seller, or enterprise organization list",
+    "href": "SS4QMC_10.0.0/reference/r_BuyerSellerOrEnterpriseOrganizationList.html"
+  },
+  {
+    "product": "sterlingcpq",
+    "query": "Caching price list headers and pricing rules",
+    "href": "SS4QMC_10.0.0/performance/c_CachingPricelistHeadersAndPricingRules.html"
+  },
+  {
+    "product": "sterlingcd",
+    "query": "IBM  Connect:Direct Servers and Clients",
+    "href": "SS4PJT_6.5.0/cd_overview/cdoverview/CDO_CD_Servers_and_Clients.html"
+  },
+  {
+    "product": "sterlingcd",
+    "query": "Saving a Process",
+    "href": "SS4PJT_6.5.0/cd_win/cdwin_system/CDWinProcessSave.html"
+  },
+  {
+    "product": "sterlingcd",
+    "query": "Issuing the MODIFY INITPARMS Command through the IUI",
+    "href": "SS4PJT_6.5.0/cd_zos/cdzos_admin/ZOS_modify_initparm_thru_IUI.html"
+  },
+  {
+    "product": "sterlingcd",
+    "query": "SSL.HANDSHAKE.ERROR = HOLD | FAIL",
+    "href": "SS4PJT_6.5.0/cd_zos/cdzos_admin/ZOS_SSL_HANDSHAKE_ERROR.html"
+  },
+  {
+    "product": "sterlingcd",
+    "query": "Validating and Testing Connections by Session",
+    "href": "SS4PJT_6.5.0/cd_zos/cdzos_secplus/ZOS_Validate_and_Test_Connections_by_Session.html"
+  },
+  {
+    "product": "sterlingcd",
+    "query": "Connect:Direct for i5/OS Copy Files Statement",
+    "href": "SS4PJT_6.5.0/cd_proclang/cd_processguide/cdprocstmtsparams/cdproc_stmt_i5_copy_files_statement.html"
+  },
+  {
+    "product": "sterlingcdi5os",
+    "query": "Features and Enhancements",
+    "href": "SSRS27_3.8.0/Chunk1447080618.html#featuresandenhancements"
+  },
+  {
+    "product": "sterlingcdi5os",
+    "query": "WRKCDUSR Command Example",
+    "href": "SSRS27_3.8.0/com-ibm-help-cd52-i5os-doc/com-ibm-help-cdi5os_install_admin-doc/WRKCDUSR_cmd_ex.html"
+  },
+  {
+    "product": "sterlingcdi5os",
+    "query": "Updating a Connect:Direct Secure Plus Node Record",
+    "href": "SSRS27_3.8.0/com-ibm-help-cd52-i5os-doc/com-ibm-help-cdi5os_secplus-doc/i5OS_secure_update_node.html"
+  },
+  {
+    "product": "sterlingcdi5os",
+    "query": "Sterling Connect:Direct for UNIX Submit Statement",
+    "href": "SSRS27_3.8.0/com-ibm-help-cdproclang-doc/com-ibm-help-cdproclang-doc/cdprocstmtsparams/cdproc_stmt_UNIX_Submit_Statement_.html"
+  },
+  {
+    "product": "sterlingcdi5os",
+    "query": "Copy an OpenVMS Sequential File to a Text Library",
+    "href": "SSRS27_3.8.0/com-ibm-help-cdproclang-doc/com-ibm-help-cdproclang-doc/cdproccopystmtex/cdproc_ex_copy_openvms_seq_file2txt_lib.html"
+  },
+  {
+    "product": "sterlingcdi5os",
+    "query": "Copy a Data Set with a Security Profile (z/OS to z/OS)",
+    "href": "SSRS27_3.8.0/com-ibm-help-cdproclang-doc/com-ibm-help-cdproclang-doc/cdproccopystmtex/cdproc_ex_copy_dataset_w_security_prof_zos2zos.html"
+  },
+  {
+    "product": "sterlingeas",
+    "query": "New Features and Enhancements",
+    "href": "SS4T7T_6.1.2/com-ibm-help-seas611-doc/com-ibm-help-seas-overview-doc/seas_whats_new.html"
+  },
+  {
+    "product": "sterlingeas",
+    "query": "Parameters to Generate a Self-Signed Certificate",
+    "href": "SS4T7T_6.1.2/com-ibm-help-seas611-doc/com-ibm-help-seas-secure-doc/seas_parameters_to_generate_a_self_signed_certificate.html"
+  },
+  {
+    "product": "sterlingeas",
+    "query": "Associating a Group Password Policy with a Group",
+    "href": "SS4T7T_6.1.2/com-ibm-help-seas611-doc/com-ibm-help-seas-secure-doc/seas_assoc_group_pw_policy_with_group.html"
+  },
+  {
+    "product": "sterlingeas",
+    "query": "Creating an Application Output Definition for TAM",
+    "href": "SS4T7T_6.1.2/com-ibm-help-seas611-doc/com-ibm-help-seas-secure-doc/seas_creating_an_appl_output_def_for_tam.html"
+  },
+  {
+    "product": "sterlingeas",
+    "query": "GET Export Accepter",
+    "href": "SS4T7T_6.1.2/com-ibm-help-seas611-doc/com-ibm-help-seas-apis-doc/Accepter/rest_api_get_export_accepter.html"
+  },
+  {
+    "product": "sterlingeas",
+    "query": "PUT Update SysGlobal",
+    "href": "SS4T7T_6.1.2/com-ibm-help-seas611-doc/com-ibm-help-seas-apis-doc/SysGlobal/rest_api_updateSysGlobal.html"
+  },
+  {
+    "product": "sterlingip",
+    "query": "Archived what's new on Cloud",
+    "href": "SSJF7L/dita_files/sip_archived_whats_new.html"
+  },
+  {
+    "product": "sterlingip",
+    "query": "Item-based safety stock",
+    "href": "SSJF7L/dita_files/c_safety_stock.html"
+  },
+  {
+    "product": "sterlingip",
+    "query": "IBM Sterling Intelligent Promising Standard Operator overview",
+    "href": "SSJF7L/dita_files/sip_containers_installation_operator_intro.html"
+  },
+  {
+    "product": "sterlingip",
+    "query": "Create individual component items",
+    "href": "SSJF7L/dita_files/sip_create_individual_comp_items.html"
+  },
+  {
+    "product": "sterlingip",
+    "query": "Promising calculations and Diagnostic APIs",
+    "href": "SSJF7L/dita_files/explainability.html"
+  },
+  {
+    "product": "sterlingip",
+    "query": "Viewing the benefits report",
+    "href": "SSJF7L/dita_files/sip_view_benefit_report.html"
+  },
+  {
+    "product": "sterlingoms",
+    "query": "SaaS infrastructure modernization",
+    "href": "SSGTJF/buc/c_saas_infrastructure_modernization.html"
+  },
+  {
+    "product": "sterlingoms",
+    "query": "Modifying a condition",
+    "href": "SSGTJF/configuration/t_ModifyingACondition.html"
+  },
+  {
+    "product": "sterlingoms",
+    "query": "Creating a node",
+    "href": "SSGTJF/configuration/t_CreatingANode.html"
+  },
+  {
+    "product": "sterlingoms",
+    "query": "Filtering the items in a quote",
+    "href": "SSGTJF/developerconcepts/c_SFS_ImplementationOfFilteringTheItemsInAQuote.html"
+  },
+  {
+    "product": "sterlingoms",
+    "query": "Defining customer information",
+    "href": "SSGTJF/configuration/c_definingcustomerinformation.html"
+  },
+  {
+    "product": "sterlingoms",
+    "query": "Marking a quote as the primary quote from the quote summary screen",
+    "href": "SSGTJF/user/t_IFS_MarkAQuoteAsThePrimaryQuoteFromTheQuoteSummaryScreen.html"
+  },
+  {
+    "product": "sterlingomssoftware",
+    "query": "… in Order Hub",
+    "href": "SS6PEW_10.0.0/newfeatures/c_omc_buc_whatsnew_onprem.html"
+  },
+  {
+    "product": "sterlingomssoftware",
+    "query": "Order fulfillment: pipelines",
+    "href": "SS6PEW_10.0.0/configuration/t_OrderFulfillmentPipelines.html"
+  },
+  {
+    "product": "sterlingomssoftware",
+    "query": "Generating custom passwords",
+    "href": "SS6PEW_10.0.0/configuration/PL_genert_custm_passwds.html"
+  },
+  {
+    "product": "sterlingomssoftware",
+    "query": "Remove a node from an item",
+    "href": "SS6PEW_10.0.0/administering/t_BC_RemoveANodeFromAnItem.html"
+  },
+  {
+    "product": "sterlingomssoftware",
+    "query": "Inbound order audit details",
+    "href": "SS6PEW_10.0.0/reference/r_InboundOrderAuditDetails.html"
+  },
+  {
+    "product": "sterlingomssoftware",
+    "query": "User interface validation for open form widgets",
+    "href": "SS6PEW_10.0.0/customization/r_wcc_userinterfacevalidationforopenformwidgets.html"
+  },
+  {
+    "product": "sterlingpem",
+    "query": "What's deprecated",
+    "href": "SSFG8Z_6.3.0/com.ibm.help.banner.doc/c_whats_deperecated.html"
+  },
+  {
+    "product": "sterlingpem",
+    "query": "Setting your default language",
+    "href": "SSFG8Z_6.3.0/tasks/pem_20_t_modify_language.html"
+  },
+  {
+    "product": "sterlingpem",
+    "query": "Designing a dialog form",
+    "href": "SSFG8Z_6.3.0/tasks/pem_20_t_creating_dialog_appearance.html"
+  },
+  {
+    "product": "sterlingpem",
+    "query": "Onboarding a Partner User by using REST API for Single Sign-On",
+    "href": "SSFG8Z_6.3.0/concepts/pem_20_c_onboarding_partner_rest_api_sso.html"
+  },
+  {
+    "product": "sterlingpem",
+    "query": "Uninstalling the Chart using Helm Command Line",
+    "href": "SSFG8Z_6.3.0/com.ibm.help.pem.deploying.doc/PEM_Local/c_uninstalling_the_chart.html"
+  },
+  {
+    "product": "sterlingpem",
+    "query": "Downloading an SSH key",
+    "href": "SSFG8Z_6.3.0/com.ibm.help.pem.repository.doc/PEM_Integration/repo_t_download_SSH_keys.html"
+  },
+  {
+    "product": "sterlingsft",
+    "query": "Listing of licenses by type",
+    "href": "SSR8KVP/licensing/c_license_types.html"
+  },
+  {
+    "product": "sterlingsft",
+    "query": "What do you get with your purchase?",
+    "href": "SSR8KVP/licensing/c_whats_with_purchase.html"
+  },
+  {
+    "product": "sterlingsft",
+    "query": "Entitlements, license metrics, and usage tracking",
+    "href": "SSR8KVP/licensing/c_entitlement_metrics_usage_tracking.html"
+  },
+  {
+    "product": "sterlingsft",
+    "query": "Flexible deployments and dual entitlements",
+    "href": "SSR8KVP/licensing/c_flex_deploy_dual_entitlement.html"
+  },
+  {
+    "product": "sterlingsecureproxy",
+    "query": "New Features and Enhancements",
+    "href": "SS6PNW_6.2.2/com-ibm-help-ssp-doc/com-ibm-help-ssp-overview-doc/ssp_whats_new.html"
+  },
+  {
+    "product": "sterlingsecureproxy",
+    "query": "Secure Proxy Engine 2 Configuration for HTTP",
+    "href": "SS6PNW_6.2.2/com-ibm-help-ssp-doc/com-ibm-help-ssp-configure-doc/ssp_fail_sspeng2http.html"
+  },
+  {
+    "product": "sterlingsecureproxy",
+    "query": "Workflow When the User Cannot Change Password",
+    "href": "SS6PNW_6.2.2/com-ibm-help-ssp-doc/com-ibm-help-ssp-scenarios-doc/reverse_proxy/ssp_hsso_wkfcanntchgpw.html"
+  },
+  {
+    "product": "sterlingsecureproxy",
+    "query": "Secure Proxy File Output",
+    "href": "SS6PNW_6.2.2/com-ibm-help-ssp-doc/com-ibm-help-ssp-admin-doc/ssp_log_secprxfileout.html"
+  },
+  {
+    "product": "sterlingsecureproxy",
+    "query": "PUT Update Blocklist Profile",
+    "href": "SS6PNW_6.2.2/com-ibm-help-ssp-doc/com-ibm-help-ssp-apis-doc/Blacklist/rest_api_updateblacklist.html"
+  },
+  {
+    "product": "sterlingsecureproxy",
+    "query": "GET All SOCKS5 Proxy Server Names",
+    "href": "SS6PNW_6.2.2/com-ibm-help-ssp-doc/com-ibm-help-ssp-apis-doc/SOCKS5/rest_api_getallsocks.html"
+  },
+  {
+    "product": "sterlingstoreengagement",
+    "query": "... in previous years",
+    "href": "SSGTZV/sim/productconcepts/sim_archived_whats_new_prev_years.html"
+  },
+  {
+    "product": "sterlingstoreengagement",
+    "query": "Printing a transfer order",
+    "href": "SSGTZV/sim/managing/sim_manage_print_to.html"
+  },
+  {
+    "product": "sterlingstoreengagement",
+    "query": "Implementing ship orders",
+    "href": "SSGTZV/sim/customization/implementing_shiporders_angjs.html"
+  },
+  {
+    "product": "sterlingstoreengagement",
+    "query": "What's changed",
+    "href": "SSGTZV/productconcepts/c_storeeng_whatschanged.html"
+  },
+  {
+    "product": "sterlingstoreengagement",
+    "query": "Verify resource permission",
+    "href": "SSGTZV/customization/c_set_up_user_permissions.html"
+  },
+  {
+    "product": "sterlingstoreengagement",
+    "query": "Defining error messages",
+    "href": "SSGTZV/customization/Cstm_Defining_Error_Messages.html"
+  },
+  {
+    "product": "sterlingtx",
+    "query": "The business role of IBM Sterling Transformation Extender",
+    "href": "SSVSD8_11.0.3/com.ibm.websphere.dtx.intro.doc/concepts/c_dstx_intro_The_Business_Role_of_Ascential_DataStage_TX.html"
+  },
+  {
+    "product": "sterlingtx",
+    "query": "Dragging a functional map name into a rule",
+    "href": "SSVSD8_11.0.3/com.ibm.websphere.dtx.md.ds.doc/tasks/t_map_design_Dragging_a_Functional_Map_Name_into_a_Rule.html"
+  },
+  {
+    "product": "sterlingtx",
+    "query": "Diagnostic log files",
+    "href": "SSVSD8_11.0.3/com.ibm.websphere.dtx.es.doc/references/r_event_server_Diagnostic_Log_Files.html"
+  },
+  {
+    "product": "sterlingtx",
+    "query": "Pagination Token Location",
+    "href": "SSVSD8_11.0.3/com.ibm.websphere.dtx.rest.doc/concepts/c_rest_adapter_pagination_token_location.html"
+  },
+  {
+    "product": "sterlingtx",
+    "query": "InitializeLibrary",
+    "href": "SSVSD8_11.0.3/com.ibm.websphere.dtx.capi.doc/initializelibrary.html"
+  },
+  {
+    "product": "sterlingtx",
+    "query": "Type 4 HIPAA Inter-segment Situation Testing",
+    "href": "SSVSD8_11.0.3/com.ibm.help.spe_hc_pk_ep.doc/concepts/c_spe_hc_Type_4_HIPAA_InterSegment_Situation_Testing.html"
   }
 ]

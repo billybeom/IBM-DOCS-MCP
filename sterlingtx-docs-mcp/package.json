@@ -1,0 +1,14 @@
+{
+  "name": "sterlingtx-docs-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for IBM Sterling Transformation Extender 11.0.3 documentation",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@ibm-docs-mcp/core": "*"
+  }
+}

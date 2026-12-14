@@ -82,6 +82,42 @@ export const BLURBS: Record<string, string> = {
   ibmmqappliance: "IBM MQ Appliance 10.0.0 — 전용 MQ 하드웨어 어플라이언스. HA, DR, 네트워크 통합",
   ibmmqaas: "IBM MQ as a Service — 클라우드 관리형 MQ 서비스(SaaS). 서비스 인스턴스, 연결 설정",
   ibmmqhpe: "IBM MQ for HPE NonStop 8.1.0 — HPE NonStop 플랫폼용 내결함성 MQ. 고가용성 메시지 큐",
+  sterlingagenthub:
+    "IBM Sterling Agent Hub 1.0.0 — Agent Hub 개요·아키텍처, OpenShift(OCP) 배포, 사용법",
+  sterlingb2bsaas:
+    "IBM Sterling B2B Integration SaaS — 클라우드 관리형 B2B 통합. Business Transaction Intelligence, InFlight, Configuration Hub, VAN, API gateway",
+  sterlingb2bsuite:
+    "IBM Sterling B2B Integration Suite 2.1.1 — B2B Integrator·File Gateway 등을 묶은 B2B 통합 스위트",
+  sterlingb2bi:
+    "IBM Sterling B2B Integrator 6.2.2 — 설치형 B2B/EDI 통합. 비즈니스 프로세스, 맵, 어댑터, File Gateway",
+  sterlingb2biagents:
+    "IBM Sterling B2B Integrator and File Gateway Agents — B2B Integrator/File Gateway 에이전트",
+  sterlingcallcenter:
+    "IBM Sterling Call Center 10.0.0 — 콜센터 주문 처리·고객 응대 (next-generation / legacy 문서 포함)",
+  sterlingcpq:
+    "IBM Sterling Configure Price Quote (CPQ) 10.0.0 — 구성·가격·견적",
+  sterlingcd:
+    "IBM Sterling Connect:Direct 6.5.0 — 분산 플랫폼(Unix/Windows) 관리형 파일 전송. Process, Secure+, Control Center",
+  sterlingcdi5os:
+    "IBM Sterling Connect:Direct for i5/OS 3.8.0 — IBM i(i5/OS) 플랫폼용 Connect:Direct",
+  sterlingeas:
+    "IBM Sterling External Authentication Server 6.1.2 — 인증서 검증(OCSP/CRL)·외부 인증",
+  sterlingip:
+    "IBM Sterling Intelligent Promising — 재고 가시성·약속(Promising)·이행 최적화 SaaS",
+  sterlingoms:
+    "IBM Sterling Order Management System (SaaS/컨테이너 계열, 키 SSGTJF) — 주문 관리",
+  sterlingomssoftware:
+    "IBM Sterling Order Management System Software 10.0.0 — 설치형 OMS. Application Console, 에이전트/이벤트, 데이터 모델",
+  sterlingpem:
+    "IBM Sterling Partner Engagement Manager 6.3.0 — 파트너 온보딩·협업 관리 (Partner Engagement Manager 1.0 / 2.0 문서 포함)",
+  sterlingsft:
+    "IBM Secure File Transfer — 보안 파일 전송 서비스(개요·리소스 중심의 소규모 문서)",
+  sterlingsecureproxy:
+    "IBM Sterling Secure Proxy 6.2.2 — DMZ 보안 프록시(SFTP/FTP/HTTP/Connect:Direct). Configuration Manager, Perimeter Server",
+  sterlingstoreengagement:
+    "IBM Sterling Store Engagement — 매장 직원용 주문 처리·픽업·재고 앱 (next-generation / legacy 문서 포함)",
+  sterlingtx:
+    "IBM Sterling Transformation Extender 11.0.3 — 데이터 변환·맵(Design Studio, Launcher, 타입 트리)",
 };
 
 /**
@@ -98,6 +134,10 @@ export const OVERLAP_NOTES: string[] = [
   '"wmis" 와 "wmmsr" 는 둘 다 Integration Server 계열이지만 다른 제품입니다. 전통적인 IS 런타임이면 "wmis", 컨테이너/경량 런타임이면 "wmmsr".',
   '"wmum" 과 "wmbroker" 는 둘 다 메시징 제품이지만 다른 제품입니다. Universal Messaging(채널/큐)이면 "wmum", webMethods Broker(문서 유형 기반)이면 "wmbroker".',
   '"wmis"/"wmmsr"/"wmum"/"wmbroker" 는 독립 문서 서버입니다. "iwhi" 에 번들된 Integration/API Gateway 문서와는 다릅니다.',
+  '"sterlingb2bi", "sterlingb2bsuite", "sterlingb2bsaas", "sterlingb2biagents" 는 모두 Sterling B2B 계열이지만 다른 제품입니다. 설치형 B2B Integrator 6.2.2 면 "sterlingb2bi", 스위트 2.1.1 이면 "sterlingb2bsuite", SaaS 면 "sterlingb2bsaas", 에이전트면 "sterlingb2biagents".',
+  '"sterlingcd" 와 "sterlingcdi5os" 는 둘 다 Connect:Direct 지만 플랫폼이 다릅니다. 분산 플랫폼(Unix/Windows)이면 "sterlingcd", IBM i(i5/OS)면 "sterlingcdi5os".',
+  '"sterlingoms" 와 "sterlingomssoftware" 는 둘 다 Order Management System 이지만 다른 제품입니다. 설치형 10.0.0 이면 "sterlingomssoftware", 그 외(SaaS/컨테이너)면 "sterlingoms".',
+  '"sterlingcd"/"sterlingsft"/"sterlingsecureproxy" 와 "activetransfer"/"aspera*" 는 모두 파일 전송 제품이지만 서로 다른 제품입니다.',
 ];
 
 /** product 파라미터 설명문을 조립한다. */

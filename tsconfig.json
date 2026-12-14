@@ -158,6 +158,60 @@
       "path": "ibmmqhpe-docs-mcp"
     },
     {
+      "path": "sterlingagenthub-docs-mcp"
+    },
+    {
+      "path": "sterlingb2bsaas-docs-mcp"
+    },
+    {
+      "path": "sterlingb2bsuite-docs-mcp"
+    },
+    {
+      "path": "sterlingb2bi-docs-mcp"
+    },
+    {
+      "path": "sterlingb2biagents-docs-mcp"
+    },
+    {
+      "path": "sterlingcallcenter-docs-mcp"
+    },
+    {
+      "path": "sterlingcpq-docs-mcp"
+    },
+    {
+      "path": "sterlingcd-docs-mcp"
+    },
+    {
+      "path": "sterlingcdi5os-docs-mcp"
+    },
+    {
+      "path": "sterlingeas-docs-mcp"
+    },
+    {
+      "path": "sterlingip-docs-mcp"
+    },
+    {
+      "path": "sterlingoms-docs-mcp"
+    },
+    {
+      "path": "sterlingomssoftware-docs-mcp"
+    },
+    {
+      "path": "sterlingpem-docs-mcp"
+    },
+    {
+      "path": "sterlingsft-docs-mcp"
+    },
+    {
+      "path": "sterlingsecureproxy-docs-mcp"
+    },
+    {
+      "path": "sterlingstoreengagement-docs-mcp"
+    },
+    {
+      "path": "sterlingtx-docs-mcp"
+    },
+    {
       "path": "unified"
     }
   ]

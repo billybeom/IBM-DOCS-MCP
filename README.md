@@ -5,6 +5,7 @@ https://github.com/Aiden-Kwak/IBM-DOCS-MCP 레파지토리 포크해서 개인�
 - IBM Aspera 제품군 (17종)
 - IBM App Connect Enterprise / Integration Bus
 - IBM MQ 제품군 (4종)
+- IBM Sterling 제품군 (18종)
 
 > **Unofficial** - IBM과 공식적으로 관련 없는 커뮤니티 프로젝트입니다.
 
@@ -14,7 +15,7 @@ IBM Bob, Claude Code, Claude Desktop 등 MCP를 지원하는 AI 클라이언트�
 
 ## MCP Servers
 
-총 **51개** 개별 서버 + **1개** 통합 서버(`unified`). 각 서버는 `search`, `read`, `toc` 3개 도구를 제공합니다.
+총 **69개** 개별 서버 + **1개** 통합 서버(`unified`). 각 서버는 `search`, `read`, `toc` 3개 도구를 제공합니다.
 
 ### API Connect / DataPower
 
@@ -99,6 +100,29 @@ IBM Bob, Claude Code, Claude Desktop 등 MCP를 지원하는 AI 클라이언트�
 | [ibmmqappliance-docs-mcp](./ibmmqappliance-docs-mcp) | IBM MQ Appliance 10.0.0 | `search_ibmmqappliance_docs`, `read_ibmmqappliance_doc`, `get_ibmmqappliance_toc` |
 | [ibmmqaas-docs-mcp](./ibmmqaas-docs-mcp) | IBM MQ as a Service | `search_ibmmqaas_docs`, `read_ibmmqaas_doc`, `get_ibmmqaas_toc` |
 | [ibmmqhpe-docs-mcp](./ibmmqhpe-docs-mcp) | IBM MQ for HPE NonStop 8.1.0 | `search_ibmmqhpe_docs`, `read_ibmmqhpe_doc`, `get_ibmmqhpe_toc` |
+
+### IBM Sterling
+
+| Server | Product | Tools |
+|--------|---------|-------|
+| [sterlingagenthub-docs-mcp](./sterlingagenthub-docs-mcp) | IBM Sterling Agent Hub 1.0.0 | `search_sterlingagenthub_docs`, `read_sterlingagenthub_doc`, `get_sterlingagenthub_toc` |
+| [sterlingb2bsaas-docs-mcp](./sterlingb2bsaas-docs-mcp) | IBM Sterling B2B Integration SaaS | `search_sterlingb2bsaas_docs`, `read_sterlingb2bsaas_doc`, `get_sterlingb2bsaas_toc` |
+| [sterlingb2bsuite-docs-mcp](./sterlingb2bsuite-docs-mcp) | IBM Sterling B2B Integration Suite 2.1.1 | `search_sterlingb2bsuite_docs`, `read_sterlingb2bsuite_doc`, `get_sterlingb2bsuite_toc` |
+| [sterlingb2bi-docs-mcp](./sterlingb2bi-docs-mcp) | IBM Sterling B2B Integrator 6.2.2 | `search_sterlingb2bi_docs`, `read_sterlingb2bi_doc`, `get_sterlingb2bi_toc` |
+| [sterlingb2biagents-docs-mcp](./sterlingb2biagents-docs-mcp) | IBM Sterling B2B Integrator and File Gateway Agents | `search_sterlingb2biagents_docs`, `read_sterlingb2biagents_doc`, `get_sterlingb2biagents_toc` |
+| [sterlingcallcenter-docs-mcp](./sterlingcallcenter-docs-mcp) | IBM Sterling Call Center 10.0.0 | `search_sterlingcallcenter_docs`, `read_sterlingcallcenter_doc`, `get_sterlingcallcenter_toc` |
+| [sterlingcpq-docs-mcp](./sterlingcpq-docs-mcp) | IBM Sterling Configure Price Quote 10.0.0 | `search_sterlingcpq_docs`, `read_sterlingcpq_doc`, `get_sterlingcpq_toc` |
+| [sterlingcd-docs-mcp](./sterlingcd-docs-mcp) | IBM Sterling Connect:Direct 6.5.0 | `search_sterlingcd_docs`, `read_sterlingcd_doc`, `get_sterlingcd_toc` |
+| [sterlingcdi5os-docs-mcp](./sterlingcdi5os-docs-mcp) | IBM Sterling Connect:Direct for i5/OS 3.8.0 | `search_sterlingcdi5os_docs`, `read_sterlingcdi5os_doc`, `get_sterlingcdi5os_toc` |
+| [sterlingeas-docs-mcp](./sterlingeas-docs-mcp) | IBM Sterling External Authentication Server 6.1.2 | `search_sterlingeas_docs`, `read_sterlingeas_doc`, `get_sterlingeas_toc` |
+| [sterlingip-docs-mcp](./sterlingip-docs-mcp) | IBM Sterling Intelligent Promising | `search_sterlingip_docs`, `read_sterlingip_doc`, `get_sterlingip_toc` |
+| [sterlingoms-docs-mcp](./sterlingoms-docs-mcp) | IBM Sterling Order Management System | `search_sterlingoms_docs`, `read_sterlingoms_doc`, `get_sterlingoms_toc` |
+| [sterlingomssoftware-docs-mcp](./sterlingomssoftware-docs-mcp) | IBM Sterling Order Management System Software 10.0.0 | `search_sterlingomssoftware_docs`, `read_sterlingomssoftware_doc`, `get_sterlingomssoftware_toc` |
+| [sterlingpem-docs-mcp](./sterlingpem-docs-mcp) | IBM Sterling Partner Engagement Manager 6.3.0 | `search_sterlingpem_docs`, `read_sterlingpem_doc`, `get_sterlingpem_toc` |
+| [sterlingsft-docs-mcp](./sterlingsft-docs-mcp) | IBM Secure File Transfer | `search_sterlingsft_docs`, `read_sterlingsft_doc`, `get_sterlingsft_toc` |
+| [sterlingsecureproxy-docs-mcp](./sterlingsecureproxy-docs-mcp) | IBM Sterling Secure Proxy 6.2.2 | `search_sterlingsecureproxy_docs`, `read_sterlingsecureproxy_doc`, `get_sterlingsecureproxy_toc` |
+| [sterlingstoreengagement-docs-mcp](./sterlingstoreengagement-docs-mcp) | IBM Sterling Store Engagement | `search_sterlingstoreengagement_docs`, `read_sterlingstoreengagement_doc`, `get_sterlingstoreengagement_toc` |
+| [sterlingtx-docs-mcp](./sterlingtx-docs-mcp) | IBM Sterling Transformation Extender 11.0.3 | `search_sterlingtx_docs`, `read_sterlingtx_doc`, `get_sterlingtx_toc` |
 
 ### BigMemory / Terracotta
 
@@ -194,6 +218,7 @@ const loadTurndown = (): TurndownCtor =>
 3. `<제품>-docs-mcp/` 폴더에 `package.json` / `tsconfig.json` / 3줄짜리 `src/index.ts`
 4. 루트 `package.json` 의 `workspaces` 와 `tsconfig.json` 의 `references` 에 등록
 5. `npm install && npm run build`
+6. (선택) 라우팅 평가에 포함하려면 `node scripts/eval-routing.mjs --add-labels <제품id>,<제품id>` — 해당 제품의 라벨만 만들어 `scripts/routing-labels.json` 에 병합합니다 (기존 라벨은 유지).
 
 IWHI 처럼 구성 제품이 여러개면 `components` 에 제품 키를 나열하면 됩니다.
 `components` 가 2개 이상이면 TOC 가 제품별로 그룹핑되고 `product` 필터가 자동으로 붙습니다.
@@ -205,8 +230,8 @@ IWHI 처럼 구성 제품이 여러개면 `components` 에 제품 키를 나열�
 
 | | 제품별 서버 (레거시) | 통합 서버 |
 |---|---|---|
-| MCP 서버 항목 | 51개 | **1개** |
-| 툴 | 153개 (~24,480토큰) | **3개** |
+| MCP 서버 항목 | 69개 | **1개** |
+| 툴 | 207개 | **3개** |
 | 제품 추가 시 | 폴더 + 설정 항목 추가 | `products.ts` 한 블록 |
 
 ```json
@@ -251,8 +276,10 @@ depth 3    3,456자        전체      68,438자  (24,000자에서 잘림)
 
 | | 결과 |
 |---|---|
-| 라우팅 모드 결과에 정답 제품 포함 | **100%** (48/48) |
-| 평균 제품 그룹 수 | 3.7개 |
+| 라우팅 모드 결과에 정답 제품 포함 | **95.9%** (189/197) |
+| 평균 제품 그룹 수 | 8.2개 |
+
+라벨 197개(제품 34종, 제품당 최대 6개) 기준입니다. 라벨이 없는 제품은 측정에 포함되지 않습니다. Sterling 제품군은 OMS 계열(`sterlingoms`, `sterlingcallcenter`, `sterlingstoreengagement`, `sterlingcpq`)끼리 문서가 겹쳐 제품 1위 적중률이 낮습니다.
 
 제품별 개별 검색을 여러 번 하는 방식(fan-out)도 시험했지만, **검색 1회를 제품별로 묶는 쪽이 요청 수는 1/6 이면서 정답 포함률은 더 높았습니다**.
 
